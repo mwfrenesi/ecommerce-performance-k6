@@ -1,0 +1,8 @@
+[
+  { "busca": "notebook", "productId": 105, "quantidade": 1 },
+  { "busca": "mouse", "productId": 210, "quantidade": 1 },
+  { "busca": "teclado", "productId": 315, "quantidade": 1 },
+  { "busca": "monitor", "productId": 420, "quantidade": 1 },
+  { "busca": "headset", "productId": 525, "quantidade": 1 },
+  { "busca": "cadeira", "productId": 630, "quantidade": 1 }
+]
